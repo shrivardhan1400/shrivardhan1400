@@ -51,7 +51,14 @@ My current development interests are **Extended Reality (AR/VR), AI-powered appl
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=shrivardhan1400&show_icons=true&hide_border=true&bg_color=0D0A16&title_color=C4B5FD&text_color=E5E7EB&icon_color=A78BFA&ring_color=8B5CF6" alt="GitHub statistics"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrivardhan1400&layout=compact&hide_border=true&bg_color=0D0A16&title_color=C4B5FD&text_color=E5E7EB" alt="Most used languages"/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrivardhan1400&bg_color=0D0A16&color=C4B5FD&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+## Contribution Snake
+
+<div align="center">
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/shrivardhan1400/shrivardhan1400/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
