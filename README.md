@@ -1,127 +1,64 @@
+<div align="center">
 
-I’m Shrivardhan Rao, a B.Tech student focused on building real-world solutions using Augmented Reality (AR), Virtual Reality (VR), and Artificial Intelligence.
+<img src="assets/vx-banner.svg" alt="VX — Shrivardhan Rao | AR, VR, AI and Game Development" width="100%"/>
 
+### Building immersive experiences and useful AI-powered software.
 
+**AR / VR Developer · AI Builder · Game Development Enthusiast**
 
+[![YouTube](https://img.shields.io/badge/YouTube-ShrivardhanVX-8B5CF6?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@shrivardhanvx)
+[![Instagram](https://img.shields.io/badge/Instagram-Connect-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shrivardhan1400)
+[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrivardhan1400@gmail.com)
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/shri-1400.bsky.social) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/SHRIVARDHAN 1400) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Gadapa Shrivardhan Rao) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@shrivardhan1400) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/SHRIVARDHAN) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Frosty_Bar_3763) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/user:32281055) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Shrivardhan1400) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/shrivardhan1400) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@shrivardhan1400) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrivardhan1400@gmail.com) 
-
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=shrivardhan1400&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
 
+I'm Shrivardhan Rao, a computer science student interested in building interactive experiences and practical software. I learn by turning ideas into prototypes, testing them, documenting what works, and improving what doesn't.
 
+My current development interests are **Extended Reality (AR/VR), AI-powered applications, and game development**.
 
+## Current focus
 
+- **XR development:** Unity, C#, AR/VR interaction design, and immersive prototypes.
+- **AI applications:** Practical AI integrations, document workflows, and full-stack products.
+- **Game development:** Prototyping gameplay systems and interactive experiences.
+- **Engineering practice:** C++, DSA, Git, documentation, and shipping projects incrementally.
 
+## Featured projects
 
+| Project | What it explores |
+|---|---|
+| [CaseBridge](https://github.com/shrivardhan1400/casebridge) | AI-assisted, human-reviewable case organization and document workflows. |
+| [VR Emergency Response Trainer](https://github.com/shrivardhan1400/VR-Emergency-Response-Trainer) | A VR training prototype focused on emergency-response interactions. |
+| [Gems VR Game](https://github.com/shrivardhan1400/gems-vr-game) | Unity VR gameplay and object interaction using XR Interaction Toolkit. |
+| [SkillGap Analyzer](https://github.com/shrivardhan1400/SkillGap-Analyzer) | A full-stack resume analysis and interview-report application. |
+| [BasketShot VR](https://github.com/shrivardhan1400/BasketShot_VR) | A virtual-reality basketball game project. |
+| [B-2 AR](https://github.com/shrivardhan1400/B-2_ar) | A Unity-based mobile AR prototype with image tracking and animation. |
 
+## Technologies
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,blender,unreal,python,js,ts,react,nodejs,express,mongodb,git,github,linux&theme=dark" alt="Technology stack"/>
+</p>
 
-
-
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=gruvbox_light"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shrivardhan1400&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=shrivardhan1400&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="40" alt="aftereffects logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/behance/behance-original.svg" height="40" alt="behance logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="linkedin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" height="40" alt="salesforce logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mastodon" height="40" alt="mastodon logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=stackoverflow" height="40" alt="stackoverflow logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unreal" height="40" alt="unrealengine logo"  />
-</div>
-
-###
-
-
-
-###
-
-
-
-###
-
-<div align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/behance/default.svg" width="52" height="40" alt="behance logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/bluesky/default.svg" width="52" height="40" alt="bluesky logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/codesandbox/default.svg" width="52" height="40" alt="codesandbox logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="52" height="40" alt="facebook logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="52" height="40" alt="hackerrank logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <img src="https://images.seeklogo.com/logo-png/64/1/itch-io-logo-png_seeklogo-649245.png" width="52" height="40" alt="itch logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" width="52" height="40" alt="microsoft-outlook logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-</div>
-
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=gruvbox_light"  />
-</div>
-
-###
-
-
-
+## GitHub activity
 
 <div align="center">
-  <h3>⚡ Activity Graph</h3>
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vardhaman2005&theme=redical&hide_border=true&bg_color=0D1117&color=FF6B6B&line=4ECDC4&point=FFE66D&custom_title=Contribution%20Activity%20Graph" alt="Activity Graph"/>
-  
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shrivardhan1400&show_icons=true&hide_border=true&bg_color=0D0A16&title_color=C4B5FD&text_color=E5E7EB&icon_color=A78BFA&ring_color=8B5CF6" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrivardhan1400&layout=compact&hide_border=true&bg_color=0D0A16&title_color=C4B5FD&text_color=E5E7EB" alt="Most used languages"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shrivardhan1400&bg_color=0D0A16&color=C4B5FD&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
 </div>
 
+---
 
+<div align="center">
 
+**Curious by default. Building through practice. Improving one project at a time.**
 
-
-![snake gif](https://github.com/shrivardhan1400/shrivardhan1400/blob/output/github-contribution-grid-snake.svg)
+</div>
